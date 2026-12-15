@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gecko_icon_bg1">#121517</color>
+    <color name="gecko_icon_bg2">#CCFF33</color>
+    <color name="gecko_icon_bg3">#121517</color>
+    <color name="gecko_icon_bg4">#CCFF33</color>
+    <color name="gecko_icon_bg5">#2E4A06</color>
+    <color name="gecko_icon_bg6">#CCFF33</color>
+</resources>

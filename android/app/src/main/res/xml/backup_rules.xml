@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 и ниже. Защищённое хранилище ключей (shared prefs) не копируем:
+     ключ шифрования остаётся в Keystore старого телефона, и после восстановления
+     хранилище не расшифровать. Ключ ИИ на новом телефоне вводится заново. -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="."/>
+</full-backup-content>

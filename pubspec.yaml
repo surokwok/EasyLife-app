@@ -1,0 +1,48 @@
+name: easylife
+description: Дневник питания, активности и веса
+publish_to: 'none'
+version: 0.11.1+45
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  path_provider: ^2.1.5
+  image_picker: ^1.1.2
+  fl_chart: ^0.69.2
+  share_plus: ^10.1.4
+  file_picker: ^8.1.6
+  http: ^1.2.2
+  webview_flutter: ^4.10.0
+  health: ^13.3.1
+  camera: ^0.11.0+2
+  flutter_image_compress: ^2.3.0
+  archive: ^3.6.1
+  photo_manager: ^3.9.0
+  material_ui: ^1.11.1
+  speech_to_text: ^7.5.0
+  record: ^7.2.0
+  url_launcher: 6.3.3
+  flutter_secure_storage: 10.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/app_icons/
+  # только для названия на заставке (DM Sans, лицензия OFL — assets/fonts/DMSans-OFL.txt)
+  fonts:
+    - family: DMSansSplash
+      fonts:
+        - asset: assets/fonts/DMSans-ExtraBold.ttf
+          weight: 800
+
